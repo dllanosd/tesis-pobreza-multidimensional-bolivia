@@ -1,0 +1,5 @@
+particion,es_pobre,n_personas,pct_personas
+TEST,0,1002592,44.9698
+TEST,1,1226887,55.0302
+TRAIN,0,4003196,44.9562
+TRAIN,1,4901455,55.0438

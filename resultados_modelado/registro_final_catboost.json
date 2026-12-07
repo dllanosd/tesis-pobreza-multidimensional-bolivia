@@ -1,0 +1,26 @@
+{
+    "modelo": "CatBoost",
+    "n_train": 8904651,
+    "n_test": 2229479,
+    "n_predictores": 25,
+    "representacion": "categorical_uint8",
+    "n_categorias_totales": 339,
+    "categorias_desconocidas_test": 0,
+    "umbral_clasificacion": 0.5,
+    "tiempo_pool_train_seg": 114.15893719999985,
+    "tiempo_entrenamiento_seg": 13851.8933408,
+    "tiempo_pool_test_seg": 14.149285800001962,
+    "tiempo_prediccion_seg": 6.793117100001837,
+    "hiperparametros": {
+        "iterations": 244,
+        "depth": 8,
+        "learning_rate": 0.10790061933340454,
+        "l2_leaf_reg": 3.968793330444372,
+        "random_strength": 0.31203728088487304,
+        "bagging_temperature": 0.15599452033620265
+    },
+    "bootstrap_type": "Bayesian",
+    "loss_function": "Logloss",
+    "random_seed": 42,
+    "thread_count": 4
+}

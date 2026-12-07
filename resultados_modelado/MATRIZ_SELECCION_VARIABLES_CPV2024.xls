@@ -1,0 +1,126 @@
+familia,variable,n_unicos,pct_nulos,uso_eda,uso_ml,decision,justificacion
+Clasificación,idep,9,0.0,Sí,Candidata,A,Cobertura completa. Se conserva para caracterización y modelado.
+Clasificación,iprov,20,0.0,No,No,C,"Solo 20 categorías, no representa el nivel provincial completo."
+Clasificación,imun,8,0.0,No,No,C,"Solo 8 categorías, no representa el nivel municipal completo."
+Clasificación,i00,3623711,0.0,Control,No,B,Identificador de hogar. Solo para partición agrupada.
+Clasificación,p24_parentes,14,0.0,Sí,Candidata,A,Parentesco. No intervino en el IPM.
+Clasificación,p25_sexo,2,0.0,Sí,Candidata,A,Sexo. No intervino en el IPM.
+Clasificación,p26_edad,101,0.0,Sí,No,B,Edad. Intervino en universos del IPM. Data leakage.
+Clasificación,edad_qui,20,0.0,Sí,No,B,Derivada de edad.
+Clasificación,g_edad,3,0.0,Sí,No,B,Derivada de edad.
+Clasificación,g_edad_bol,3,0.0,Sí,No,B,Derivada de edad.
+Clasificación,p28_cn,3,0.0,Sí,Candidata,A,Inscripción en Registro Civil.
+Clasificación,p29_ci,4,0.0,Sí,Candidata,A,Tenencia de Cédula.
+Clasificación,p30a_public,3,0.0,Sí,Candidata,A,Atención en salud pública.
+Clasificación,p30b_caja,3,0.0,Sí,Candidata,A,Atención en Caja de Salud.
+Clasificación,p30c_privad,3,0.0,Sí,Candidata,A,Atención en salud privada.
+Clasificación,p30d_atedom,3,0.0,Sí,Candidata,A,Atención a domicilio.
+Clasificación,p30e_tradic,3,0.0,Sí,Candidata,A,Medicina tradicional.
+Clasificación,p30f_autome,3,0.0,Sí,Candidata,A,Automedicación.
+Clasificación,p30g_casera,3,0.0,Sí,Candidata,A,Remedios caseros.
+Clasificación,p31_afiliado,5,0.0,Sí,No,B,Utilizada en el IPM. Data leakage.
+Clasificación,p31_cobersalud,3,2.18,Sí,No,B,Derivada de afiliación. Data leakage.
+Clasificación,p32_pueblo_per,3,0.0,Sí,No,C,Redundante con p32_pueblos.
+Clasificación,p32_pueblos,59,0.0,Sí,Candidata,A,Autoidentificación étnica.
+Clasificación,idioma_mat,80,1.55,Sí,Candidata,A,Idioma materno.
+Clasificación,idioma_mayor_uso,77,1.16,Sí,Candidata,A,Idioma de mayor uso.
+Clasificación,p331_idiohab1_cod,77,2.37,No,No,C,Alta redundancia y nulos.
+Clasificación,p332_idiohab2_cod,79,65.82,No,No,C,Alta redundancia y nulos.
+Clasificación,p333_idiohab3_cod,75,97.51,No,No,C,97% nulos.
+Clasificación,p334_idiohab_no,2,97.63,No,No,C,97% nulos.
+Clasificación,p341_idiomat_cod,80,2.35,No,No,C,Redundante con idioma_mat.
+Clasificación,p342_idiomat_no,2,97.65,No,No,C,97% nulos.
+Clasificación,p32_pueblo_cod,134,62.17,No,No,C,62% nulos.
+Clasificación,p42a_ver,6,7.61,Sí,Candidata,A,Dificultad para ver. No intervino en el IPM.
+Clasificación,p42b_oir,6,7.61,Sí,Candidata,A,Dificultad para oír.
+Clasificación,p42c_camina,6,7.61,Sí,Candidata,A,Dificultad para caminar.
+Clasificación,p42d_comuni,6,7.61,Sí,Candidata,A,Dificultad para comunicarse.
+Clasificación,p42_discap,3,9.89,Sí,No,B,Variable derivada/resumen de discapacidad.
+Clasificación,p43_pago,4,11.33,Sí,No,B,Data leakage (indicador de empleo).
+Clasificación,p44_nego,4,41.36,Sí,No,B,Data leakage.
+Clasificación,p45_agro,4,49.79,Sí,No,B,Data leakage.
+Clasificación,p46_dest,4,87.57,Sí,No,B,Data leakage.
+Clasificación,p47_otro,5,53.75,Sí,No,B,Data leakage.
+Clasificación,p48_nocu,9,59.53,Sí,No,B,Data leakage.
+Clasificación,p49_ocu_1d,13,51.8,Sí,No,B,Utilizada en el IPM. Data leakage.
+Clasificación,ocu_1d_19,13,52.08,Sí,No,B,Derivada de ocupación.
+Clasificación,p50_semp,8,51.8,Sí,No,B,Utilizada en el IPM. Data leakage.
+Clasificación,p51_actec_2d,24,0.0,Sí,No,B,Actividad económica. Data leakage.
+Clasificación,act_eco_2d_19,24,52.08,Sí,No,B,Derivada de actividad.
+Clasificación,p52_mov,6,51.8,Sí,No,B,Movilidad/empleo. Data leakage.
+Clasificación,p52_dep_mov_cod,11,94.7,No,No,C,Geografía derivada de movimiento.
+Clasificación,p52_mun_mov_cod,448,94.7,No,No,C,Geografía derivada de movimiento.
+Clasificación,p52_pais_mov_cod,57,99.93,No,No,C,Geografía derivada de movimiento.
+Clasificación,pet_19,4,0.9,Sí,No,B,Población en edad de trabajar.
+Clasificación,condact_19,7,0.9,Sí,No,B,Condición de actividad. Data leakage.
+Clasificación,ft_19,4,50.35,Sí,No,B,Fuerza de trabajo.
+Clasificación,fft_19,6,65.37,Sí,No,B,Fuera de la fuerza de trabajo.
+Clasificación,ocu_1d_13,13,46.8,No,No,C,"Variable de censo 2013, no aplica a 2024."
+Clasificación,p50_catocu_13,8,46.8,No,No,C,Variable de censo 2013.
+Clasificación,act_eco_2d_13,24,46.8,No,No,C,Variable de censo 2013.
+Clasificación,pet_13,4,0.9,No,No,C,Variable de censo 2013.
+Clasificación,condact_13,7,0.9,No,No,C,Variable de censo 2013.
+Clasificación,pea_13,4,45.32,No,No,C,Variable de censo 2013.
+Clasificación,pei_13,5,70.27,No,No,C,Variable de censo 2013.
+Clasificación,p53_ecivil,8,21.39,Sí,Candidata,A,Estado civil. No intervino en el IPM.
+Clasificación,p54_hvtot,24,60.02,Sí,No,B,60% nulos. Se usó en EDA pero se sacó para evitar sesgos.
+Clasificación,p54a_hvtot_muj,19,60.02,No,No,C,Derivada de hijos nacidos.
+Clasificación,p54b_hvtot_hom,21,60.02,No,No,C,Derivada de hijos nacidos.
+Clasificación,p55_hstot,24,68.9,Sí,No,B,68% nulos. Redundante con p54.
+Clasificación,p55a_hstot_muj,17,68.9,No,No,C,Derivada.
+Clasificación,p55b_hstot_hom,19,68.9,No,No,C,Derivada.
+Clasificación,p56_edadmad,48,68.9,No,No,C,68% nulos.
+Clasificación,p57a_uhnacmes,14,68.9,No,No,C,No aplica al modelo.
+Clasificación,p57b_uhnacan,77,68.9,No,No,C,No aplica al modelo.
+Clasificación,p58_uhsobre,4,68.9,No,No,C,No aplica al modelo.
+Clasificación,p59_atparto,10,68.9,No,No,C,No aplica al modelo.
+Clasificación,hulta,4,68.9,No,No,C,Derivada.
+Clasificación,p59_partocalif,3,93.72,No,No,C,Alta nulidad.
+Clasificación,p59_mef,10,93.72,No,No,C,Alta nulidad.
+Clasificación,dep_nac_cod,11,0.0,Sí,Candidata,A,Departamento de nacimiento.
+Clasificación,prov_nac_cod,124,0.0,No,No,C,Provincia (alta cardinalidad).
+Clasificación,mun_nac_cod,464,0.0,No,No,C,Municipio (alta cardinalidad).
+Clasificación,dep_res_cod,11,0.0,No,No,C,Redundante con idep (departamento actual).
+Clasificación,prov_res_cod,124,0.0,No,No,C,Provincia actual.
+Clasificación,mun_res_cod,455,0.0,No,No,C,Municipio actual.
+Clasificación,dep_res5_cod,11,0.0,Sí,Candidata,A,Departamento de residencia 5 años antes.
+Clasificación,prov_res5_cod,124,0.0,No,No,C,Provincia 5 años antes.
+Clasificación,mun_res5_cod,458,0.0,No,No,C,Municipio 5 años antes.
+Clasificación,dep_lab_cod,11,54.44,No,No,C,Departamento laboral.
+Clasificación,prov_lab_cod,124,54.44,No,No,C,Provincia laboral.
+Clasificación,mun_lab_cod,448,54.44,No,No,C,Municipio laboral.
+Clasificación,c_i,63,0.0,Control,No,B,Puntaje IPM. Data leakage.
+Clasificación,es_pobre,2,0.0,Target,No,B,Variable objetivo.
+Clasificación,n_indeterminados,2,0.0,Control,No,B,Control de calidad.
+Clasificación,v01_tipoviv,6,0.0,No,No,C,Solo identifica el tipo de vivienda.
+Clasificación,v17_tenencia,8,0.0,Sí,Candidata,A,Tenencia de vivienda. No intervino en el IPM.
+Clasificación,tip_hog,8,0.0,Sí,Candidata,A,Tipo de hogar. No intervino en el IPM.
+Clasificación,urbrur,2,0.0,Sí,No,B,Urbano/Rural. Data leakage (se usó en área).
+Clasificación,p35_lugnac,4,0.0,Revisar,Revisar,B,Pendiente de clasificar.
+Clasificación,p35j_deptocod,11,65.16,Revisar,Revisar,B,Pendiente de clasificar.
+Clasificación,p35h1_provcod,22,65.16,Revisar,Revisar,B,Pendiente de clasificar.
+Clasificación,p35h_muncod,10,65.16,Revisar,Revisar,B,Pendiente de clasificar.
+Clasificación,p354_anllega,98,98.41,Revisar,Revisar,B,Pendiente de clasificar.
+Clasificación,p353_paisnac_cod,165,98.41,Revisar,Revisar,B,Pendiente de clasificar.
+Clasificación,p36_lugres,4,0.0,Revisar,Revisar,B,Pendiente de clasificar.
+Clasificación,p361_anres,117,3.81,Revisar,Revisar,B,Pendiente de clasificar.
+Clasificación,p36j_deptocod,11,97.09,Revisar,Revisar,B,Pendiente de clasificar.
+Clasificación,p36h1_provcod,22,97.09,Revisar,Revisar,B,Pendiente de clasificar.
+Clasificación,p36h_muncod,10,97.09,Revisar,Revisar,B,Pendiente de clasificar.
+Clasificación,p363_paisres_cod,84,99.82,Revisar,Revisar,B,Pendiente de clasificar.
+Clasificación,p37_lugres5,5,0.0,Revisar,Revisar,B,Pendiente de clasificar.
+Clasificación,p37j_deptocod,11,90.58,Revisar,Revisar,B,Pendiente de clasificar.
+Clasificación,p37h1_provcod,22,90.58,Revisar,Revisar,B,Pendiente de clasificar.
+Clasificación,p37h_muncod,10,90.58,Revisar,Revisar,B,Pendiente de clasificar.
+Clasificación,p373_paisres5_cod,150,99.09,Revisar,Revisar,B,Pendiente de clasificar.
+Clasificación,p38_asiste,9,0.0,Revisar,Revisar,B,Pendiente de clasificar.
+Clasificación,p39_tipoest,4,59.96,Revisar,Revisar,B,Pendiente de clasificar.
+Clasificación,p40_lee,4,7.61,Revisar,Revisar,B,Pendiente de clasificar.
+Clasificación,p41a_nivel,15,7.61,Revisar,Revisar,B,Pendiente de clasificar.
+Clasificación,p41b_curso,11,7.61,Revisar,Revisar,B,Pendiente de clasificar.
+Clasificación,p41a_nivel_act,12,7.61,Revisar,Revisar,B,Pendiente de clasificar.
+Clasificación,p41b_curso_act,9,7.61,Revisar,Revisar,B,Pendiente de clasificar.
+Clasificación,nivel_edu,5,35.62,Revisar,Revisar,B,Pendiente de clasificar.
+Clasificación,aestudio,25,35.62,Revisar,Revisar,B,Pendiente de clasificar.
+Clasificación,asiste,3,3.74,Revisar,Revisar,B,Pendiente de clasificar.
+Clasificación,gedadedu,8,3.74,Revisar,Revisar,B,Pendiente de clasificar.

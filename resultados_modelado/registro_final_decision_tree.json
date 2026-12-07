@@ -1,0 +1,25 @@
+{
+    "modelo": "Decision Tree",
+    "n_train": 8904651,
+    "n_test": 2229479,
+    "n_predictores_originales": 25,
+    "n_columnas_ohe": 339,
+    "representacion": "one_hot_sparse_csr_float32",
+    "categorias_desconocidas_test": 0,
+    "umbral_clasificacion": 0.5,
+    "tiempo_entrenamiento_seg": 156.53103430000192,
+    "tiempo_ohe_test_seg": 0.8581147000004421,
+    "tiempo_prediccion_seg": 0.2968140000011772,
+    "profundidad_efectiva": 6,
+    "n_hojas": 64,
+    "n_nodos": 127,
+    "hiperparametros": {
+        "criterion": "gini",
+        "max_depth": 6,
+        "min_samples_split": 86,
+        "min_samples_leaf": 5,
+        "max_features": null,
+        "ccp_alpha": 4.222158735573939e-07
+    },
+    "random_state": 42
+}

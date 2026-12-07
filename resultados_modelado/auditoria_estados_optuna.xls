@@ -1,0 +1,5 @@
+modelo,trials_totales,complete,pruned,fail,running,waiting
+Decision Tree,30,30,0,0,0,0
+XGBoost,40,40,0,0,0,0
+LightGBM,40,40,0,0,0,0
+CatBoost,10,10,0,0,0,0

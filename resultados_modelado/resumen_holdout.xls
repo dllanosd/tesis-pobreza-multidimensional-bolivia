@@ -1,0 +1,3 @@
+particion,n_hogares,n_personas,n_no_pobres,n_pobres,pct_pobres
+TRAIN,2898968,8904651,4003196,4901455,55.0438
+TEST,724743,2229479,1002592,1226887,55.0302

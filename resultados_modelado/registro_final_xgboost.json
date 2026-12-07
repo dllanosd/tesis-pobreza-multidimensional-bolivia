@@ -1,0 +1,29 @@
+{
+    "modelo": "XGBoost",
+    "n_train": 8904651,
+    "n_test": 2229479,
+    "n_predictores_originales": 25,
+    "n_columnas_ohe": 339,
+    "representacion": "one_hot_sparse_csr_float32",
+    "categorias_desconocidas_test": 0,
+    "umbral_clasificacion": 0.5,
+    "tiempo_entrenamiento_seg": 511.59212689999913,
+    "tiempo_ohe_test_seg": 0.8722530000013649,
+    "tiempo_prediccion_seg": 24.841938099998515,
+    "hiperparametros": {
+        "n_estimators": 322,
+        "max_depth": 9,
+        "learning_rate": 0.022231414512815108,
+        "min_child_weight": 6,
+        "subsample": 0.6615380111845399,
+        "colsample_bytree": 0.7708597571875587,
+        "gamma": 3.0939365215224326,
+        "reg_alpha": 5.855485015033979e-06,
+        "reg_lambda": 1.8899664410060477
+    },
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "tree_method": "hist",
+    "random_state": 42,
+    "n_jobs": 4
+}

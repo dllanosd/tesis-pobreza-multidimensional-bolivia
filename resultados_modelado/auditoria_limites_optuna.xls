@@ -1,0 +1,29 @@
+modelo,parametro,valor,minimo,maximo,en_limite
+Decision Tree,max_depth,6.0,4.0,30.0,False
+Decision Tree,min_samples_split,86.0,2.0,100.0,False
+Decision Tree,min_samples_leaf,5.0,1.0,50.0,False
+Decision Tree,ccp_alpha,4.222158735573939e-07,1e-07,0.001,False
+XGBoost,n_estimators,322.0,100.0,500.0,False
+XGBoost,max_depth,9.0,3.0,10.0,False
+XGBoost,learning_rate,0.022231414512815108,0.02,0.2,False
+XGBoost,min_child_weight,6.0,1.0,15.0,False
+XGBoost,subsample,0.6615380111845399,0.6,1.0,False
+XGBoost,colsample_bytree,0.7708597571875587,0.6,1.0,False
+XGBoost,gamma,3.0939365215224326,0.0,5.0,False
+XGBoost,reg_alpha,5.855485015033979e-06,1e-08,1.0,False
+XGBoost,reg_lambda,1.8899664410060477,0.001,10.0,False
+LightGBM,n_estimators,257.0,100.0,500.0,False
+LightGBM,learning_rate,0.02357196572162349,0.02,0.2,False
+LightGBM,num_leaves,96.0,15.0,127.0,False
+LightGBM,max_depth,8.0,3.0,12.0,False
+LightGBM,min_child_samples,21.0,10.0,100.0,False
+LightGBM,subsample,0.818506441760407,0.6,1.0,False
+LightGBM,colsample_bytree,0.6571286056345119,0.6,1.0,False
+LightGBM,reg_alpha,2.536590475968903e-05,1e-08,1.0,False
+LightGBM,reg_lambda,0.09141341898430684,0.001,10.0,False
+CatBoost,iterations,244.0,150.0,400.0,False
+CatBoost,depth,8.0,4.0,8.0,True
+CatBoost,learning_rate,0.10790061933340454,0.02,0.2,False
+CatBoost,l2_leaf_reg,3.968793330444372,1.0,10.0,False
+CatBoost,random_strength,0.31203728088487304,0.0,2.0,False
+CatBoost,bagging_temperature,0.15599452033620265,0.0,1.0,False

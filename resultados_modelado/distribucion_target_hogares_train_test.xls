@@ -1,0 +1,5 @@
+particion,es_pobre,n_hogares,pct_hogares
+TEST,0,369623,51.0006
+TEST,1,355120,48.9994
+TRAIN,0,1478488,51.0005
+TRAIN,1,1420480,48.9995
